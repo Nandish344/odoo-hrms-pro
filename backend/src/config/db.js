@@ -20,6 +20,7 @@ async function initMySQLPool() {
       waitForConnections: true,
       connectionLimit: 10,
       queueLimit: 0,
+      connectTimeout: 2000,
       enableKeepAlive: true,
       keepAliveInitialDelay: 0
     });
