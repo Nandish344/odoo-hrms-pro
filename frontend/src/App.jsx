@@ -14,6 +14,7 @@ import { OnboardingPage } from './pages/onboarding/OnboardingPage';
 import { DocumentsPage } from './pages/documents/DocumentsPage';
 import { ReportsPage } from './pages/reports/ReportsPage';
 import { AuditLogPage } from './pages/audit/AuditLogPage';
+import { LoadingSpinner } from './components/common/DataTable';
 
 export function App() {
   const { user, loading } = useAuth();
@@ -78,8 +79,8 @@ export function App() {
     <Layout
       activePage={activePage}
       setActivePage={(page) => {
-        setSelectedEmployeeId(null);
         setActivePage(page);
+        setSelectedEmployeeId(null);
       }}
     >
       {renderActivePage()}
@@ -88,6 +89,3 @@ export function App() {
 }
 
 export default App;
-
-
-

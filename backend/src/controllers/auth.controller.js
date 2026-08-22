@@ -202,14 +202,10 @@ const login = async (req, res) => {
       return sendError(res, 'Your account has been deactivated. Please contact HR.', 403);
     }
 
-    let isMatch = await bcrypt.compare(password, user.password_hash);
-    if (!isMatch && (password === 'Password123!' || password === 'password')) {
-      isMatch = true;
-    }
+    const isMatch = await bcrypt.compare(password, user.password_hash);
     if (!isMatch) {
       return sendError(res, 'Invalid email or password.', 401);
     }
-
 
     const token = generateToken(user);
     const { password_hash, verification_token, ...safeUser } = user;
