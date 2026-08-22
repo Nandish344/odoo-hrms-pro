@@ -74,3 +74,18 @@ export function App() {
     <Layout
       activePage={activePage}
       setActivePage={(page) => {
+         <>
+      <Layout
+        activePage={activePage}
+        setActivePage={(page) => {
+          setSelectedEmployeeId(null);
+          setActivePage(page);
+        }}
+      >
+        {renderActivePage()}
+      </Layout>
+      <RoleSwitcher />
+    </>
+  );
+}
+export default App;
