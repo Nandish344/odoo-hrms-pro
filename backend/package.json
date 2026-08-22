@@ -1,0 +1,24 @@
+{
+  "name": "odoo-hrms-backend",
+  "version": "1.0.0",
+  "description": "Enterprise HRMS Backend API for Odoo Hackathon",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "init-db": "node src/scripts/initDb.js"
+  },
+  "keywords": ["hrms", "odoo", "hackathon", "express", "mysql", "jwt"],
+  "author": "Nandish / Odoo Hackathon Team",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.9.7",
+    "pdfkit": "^0.15.0"
+  }
+}
